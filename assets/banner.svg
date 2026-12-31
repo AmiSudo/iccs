@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="620" viewBox="0 0 1600 620" role="img" aria-label="ICCS, Islamic Content Creation Skills">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B2321"/>
+      <stop offset="0.55" stop-color="#10302D"/>
+      <stop offset="1" stop-color="#1B1A15"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE7B8"/>
+      <stop offset="0.5" stop-color="#E8B86D"/>
+      <stop offset="1" stop-color="#B98544"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.78" cy="0.32" r="0.55">
+      <stop offset="0" stop-color="#E8B86D" stop-opacity="0.32"/>
+      <stop offset="0.55" stop-color="#E8B86D" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#E8B86D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="arch" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#2F6F6A" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#E8B86D" stop-opacity="0.75"/>
+    </linearGradient>
+    <pattern id="stars" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M32 22l4 6 6 4-6 4-4 6-4-6-6-4 6-4z" fill="#E8B86D" opacity="0.16"/>
+      <circle cx="4" cy="4" r="1.2" fill="#F6F0E4" opacity="0.18"/>
+    </pattern>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="620" fill="url(#bg)"/>
+  <rect width="1600" height="620" fill="url(#stars)"/>
+  <rect width="1600" height="620" fill="url(#halo)"/>
+
+  <path d="M0 520 C260 470 420 500 620 486 C860 470 1040 500 1260 478 C1400 464 1520 486 1600 470 L1600 620 L0 620 Z" fill="#0A1B1A" opacity="0.85"/>
+  <path d="M0 556 C300 530 520 548 760 536 C1020 524 1240 548 1600 528 L1600 620 L0 620 Z" fill="#081413"/>
+
+  <g transform="translate(1180 108)">
+    <path d="M220 30 C300 110 352 190 352 290 L352 420 L88 420 L88 290 C88 190 140 110 220 30 Z" fill="url(#arch)" opacity="0.22"/>
+    <path d="M220 62 C286 132 328 200 328 292 L328 396 L112 396 L112 292 C112 200 154 132 220 62 Z" fill="none" stroke="url(#gold)" stroke-width="3" opacity="0.9"/>
+    <path d="M220 96 C272 154 304 210 304 294 L304 372 L136 372 L136 294 C136 210 168 154 220 96 Z" fill="none" stroke="#F6F0E4" stroke-width="1.5" opacity="0.35"/>
+    <line x1="220" y1="62" x2="220" y2="396" stroke="#E8B86D" stroke-width="1.5" opacity="0.35"/>
+    <line x1="112" y1="292" x2="328" y2="292" stroke="#E8B86D" stroke-width="1.5" opacity="0.35"/>
+    <circle cx="220" cy="196" r="10" fill="#FFE7B8"/>
+    <circle cx="220" cy="196" r="44" fill="#FFE7B8" opacity="0.35" filter="url(#soft)"/>
+  </g>
+
+  <g transform="translate(1494 96)" opacity="0.95">
+    <rect x="-26" y="-26" width="52" height="52" fill="none" stroke="url(#gold)" stroke-width="2.5"/>
+    <rect x="-26" y="-26" width="52" height="52" fill="none" stroke="url(#gold)" stroke-width="2.5" transform="rotate(45)"/>
+    <circle r="6" fill="#FFE7B8"/>
+  </g>
+
+  <g transform="translate(110 168)">
+    <text x="0" y="0" font-family="Georgia, 'Times New Roman', serif" font-size="28" letter-spacing="10" fill="#E8B86D" opacity="0.9">ISLAMIC CONTENT CREATION</text>
+    <text x="-6" y="168" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="196" letter-spacing="6" fill="url(#gold)">ICCS</text>
+    <text x="0" y="248" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#F6F0E4">Skills for truthful, beautiful Islamic shorts</text>
+    <line x1="0" y1="292" x2="560" y2="292" stroke="#E8B86D" stroke-width="1.5" opacity="0.5"/>
+    <text x="0" y="344" font-family="'Segoe UI', Arial, sans-serif" font-size="27" fill="#EDE4D3" opacity="0.86">13 skills  ·  verified sources  ·  correct Arabic</text>
+    <text x="0" y="386" font-family="'Segoe UI', Arial, sans-serif" font-size="27" fill="#EDE4D3" opacity="0.86">cinematic story scenes  ·  synced word glow  ·  plain English subtitles</text>
+  </g>
+</svg>
