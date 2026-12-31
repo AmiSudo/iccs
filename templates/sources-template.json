@@ -1,0 +1,29 @@
+{
+  "video": {
+    "topic": "",
+    "date": "",
+    "verifier": ""
+  },
+  "claims": [
+    {
+      "claim_id": "C1",
+      "script_line": "",
+      "claim_type": "quran",
+      "claim_text": "",
+      "source_title": "",
+      "author_or_institution": "",
+      "exact_reference": "",
+      "url_or_identifier": "",
+      "quoted_text": "",
+      "retrieved_on": "",
+      "script_edition": "",
+      "screen_source_line": "",
+      "spoken_source_line": "",
+      "checks_run": [],
+      "grading": null,
+      "verification_status": "unverified",
+      "reviewer_notes": "",
+      "needs_printed_mushaf_check": true
+    }
+  ]
+}
