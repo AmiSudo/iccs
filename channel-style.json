@@ -1,0 +1,54 @@
+{
+  "channel_name": "",
+  "palette": {
+    "bg": "#F6F0E4",
+    "surface": "#EDE4D3",
+    "text": "#1E1B16",
+    "muted": "#6B6458",
+    "accent": "#2F6F6A",
+    "glow": "#FFC96B",
+    "warm": "#FFE7B8",
+    "cool": "#3E5C74"
+  },
+  "fonts": {
+    "body": "Tajawal",
+    "latin": "Inter",
+    "quran": "Amiri Quran",
+    "license": "OFL"
+  },
+  "logo": null,
+  "caption_style": {
+    "max_lines": 2,
+    "highlight": true,
+    "position": "lower_safe",
+    "glow": "word_by_word_from_real_timestamps",
+    "glow_active": "#FFE7B8",
+    "glow_finished": "#FFF8EC",
+    "glow_upcoming": "#8C8478"
+  },
+  "english_subtitle": {
+    "enabled": true,
+    "position": "directly_under_arabic",
+    "colour": "#F6F0E4",
+    "opacity": 0.92,
+    "size_ratio_to_arabic": 0.75,
+    "glow": false,
+    "animation": "none",
+    "max_lines": 2
+  },
+  "transition_style": "soft_push_fade",
+  "illustration_style": "cinematic_layered_vector_story",
+  "story_style": {
+    "beats": 5,
+    "characters": "ordinary modern anonymous people",
+    "depth_layers_min": 5,
+    "motion_every_seconds": 2,
+    "camera_moves": ["slow_push_in", "gentle_pan", "tilt_up", "pull_back", "rack_focus"],
+    "light_shift_at_beat_4": true
+  },
+  "voice_id": "fBrMmiMnSASBO8zrSp2I",
+  "voice_model": "eleven_multilingual_v2",
+  "sound_policy": "voice_only_optional_soft_sfx_no_music",
+  "recurring_motifs": ["arch", "desert_line", "eight_point_star"],
+  "approved_by_owner": true
+}
